@@ -33,7 +33,7 @@ A marketing analytics project evaluating digital marketing campaign performance 
 
 ## Executive Dashboard
 
-![Executive Dashboard](<img width="2400" height="1350" alt="dashboard" src="https://github.com/user-attachments/assets/795f77e1-5967-4e3b-887f-37aaa266cc5e" />
+(<img width="2400" height="1350" alt="dashboard" src="https://github.com/user-attachments/assets/795f77e1-5967-4e3b-887f-37aaa266cc5e" />
 
 ## Project Files
 - Raw marketing campaign dataset
